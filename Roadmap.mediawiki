@@ -34,6 +34,6 @@
 |-
 | Not Started
 | Delegated Restarters
-| Filesystem Restarter
+| Device Restarter
 | A delegated restarter for Devices. As with filesystems, we don't want to reinvent the wheel, so figure out how to talk to existing tools.
 |}
