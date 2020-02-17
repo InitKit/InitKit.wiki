@@ -1,6 +1,6 @@
-# Roadmap
+= Roadmap =
 
-## Core
+== Core ==
 
 {| class="wikitable"
 | Status
@@ -19,7 +19,7 @@
 | A delegated restarter for socket-activated services. Investigate whether we can integrate with inetd. 
 |}
 
-## Possibly
+== Possibly - needs thought ==
 
 {| class="wikitable"
 | Status
